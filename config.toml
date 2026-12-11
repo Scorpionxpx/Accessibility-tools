@@ -1,0 +1,19 @@
+[[button]]
+label = "Internet"
+color = [30, 110, 200]
+action = { type = "launch", path = "C:\\Program Files\\Mozilla Firefox\\firefox.exe" }
+
+[[button]]
+label = "Bloc-notes"
+color = [60, 150, 90]
+action = { type = "launch", path = "notepad.exe" }
+
+[[button]]
+label = "Eteindre"
+color = [190, 50, 50]
+action = { type = "shutdown" }
+
+[[button]]
+label = "Bureau Windows"
+color = [90, 90, 90]
+action = { type = "exit" }
